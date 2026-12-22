@@ -12,5 +12,5 @@
     "check": "node --check src/app.js && node --check src/media.js && node --check public/sw.js && npm test"
   },
   "dependencies": {"@huggingface/diffusers": "0.0.1-preview.2"},
-  "devDependencies": {"vite": "6.1.0"}
+  "devDependencies": {"vite": "8.4.5"}
 }
